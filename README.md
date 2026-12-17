@@ -2,6 +2,8 @@
 
 An end-to-end **Business Intelligence & Supply Operations Analytics** case study built on **Google Cloud Platform (BigQuery)**, **SQL**, **Python**, and **Looker Studio / Power BI**.
 
+> **Live Executive Dashboard (Powered by BigQuery):** [https://irajnishchauhan.github.io/supply-analytics-gcp/](https://irajnishchauhan.github.io/supply-analytics-gcp/)
+
 ![Executive Supply Funnel, SLA & Forecasting Dashboard](./docs/dashboard-preview.png)
 
 Designed to mirror real-world two-sided marketplace challenges: **supply onboarding bottlenecks, SLA/TAT tail latency (P50 vs. P90), seasonal demand spikes, and automated statistical anomaly detection**.
